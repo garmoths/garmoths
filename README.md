@@ -3,11 +3,10 @@
 
   <br><br>
   
-  <h1>Hi there, I'm Garmoths </h1>
+  <h1>Garmoths</h1>
   
   <p align="center">
-    <b>Developer · Cybersecurity Enthusiast · Builder</b><br>
-    <i>Turning complex security problems into clean, scalable, and working software.</i>
+    Software developer working on security and backend systems.
   </p>
 
   
@@ -15,9 +14,7 @@
 
 <br>
 
-## 🛠️ Tech Stack & Arsenal
-
-> **Core Focus:** Building secure, high-performance backend systems and integrating AI-driven automation.
+## Tech stack
 
 <table>
   <tr>
@@ -48,21 +45,19 @@
 
 <br>
 
-## 🚀 Featured Projects
+## Projects
 
-Here are some of the projects I am most proud of. They showcase my focus on security, AI, and scalable architecture:
-
-| 🏆 Project | 📝 Description | 💡 Key Technologies |
+| Project | Description | Built with |
 |:---|:---|:---|
-| **[🌍 Aeolus](https://github.com/garmoths/datamaycry)** | NASA Space Apps Challenge 2026 project (team Data May Cry). Turns 46 years of NASA MERRA-2 climate data into a plain answer for any place on a 3D globe: what changed, by how much, and how sure we are. Mann-Kendall + Sen's slope in the browser, checked against NOAA stations and NASA GISTEMP. [Live site](https://aeolusclimate.vercel.app) | `TypeScript`, `React`, `MapLibre`, `Python`, `NASA MERRA-2` |
-| **[🛡️ Panoptes](https://github.com/garmoths/panoptes)** | Open-source, self-hosted phishing checker: paste a link, SMS or e-mail and get one explainable verdict, cross-checked against public phishing feeds. No API key needed. | `FastAPI`, `React`, `three.js`, `Celery`, `SQLite` |
-| **[🦎 Yamori](https://github.com/garmoths/yamori)** | Self-hosted SIEM in a single file: collects server logs, detects attacks live with Sigma rules, links related events into one incident, and explains what happened and what to do. Works from the terminal and the browser. | `Go`, `SQLite`, `Sigma`, `JavaScript` |
-| **[🚄 YHT Catcher](https://github.com/garmoths/yht-catcher)** | High-speed train seat tracking automation with 2-stage verification, smart cooldown, and instant WhatsApp notifications via Twilio. | `Python`, `Selenium`, `Twilio API` |
-| **[🎛️ Granulab](https://github.com/garmoths/granulab)** | Android granular synthesizer with real-time sample processing, interactive EQ, an FX rack, and WAV recording. | `Kotlin`, `Jetpack Compose`, `C++`, `Oboe` |
+| **[Aeolus](https://github.com/garmoths/datamaycry)** | Shows how the climate has changed at any place on a 3D globe, from NASA data. Built for NASA Space Apps 2026. [Live site](https://aeolusclimate.vercel.app) | TypeScript, React, MapLibre, Python |
+| **[Panoptes](https://github.com/garmoths/panoptes)** | Self-hosted phishing checker for links, SMS and e-mail, with a verdict it can explain. | FastAPI, React, Celery, SQLite |
+| **[Yamori](https://github.com/garmoths/yamori)** | Self-hosted SIEM in a single file. Detects attacks in server logs and links them into one incident. | Go, SQLite, Sigma, JavaScript |
+| **[YHT Catcher](https://github.com/garmoths/yht-catcher)** | Watches high-speed train tickets and sends a WhatsApp message when a seat opens. | Python, Selenium, Twilio |
+| **[Granulab](https://github.com/garmoths/granulab)** | Granular synthesizer for Android with effects and WAV recording. | Kotlin, Jetpack Compose, C++, Oboe |
 
 <br>
 
-## 📈 GitHub Stats
+## Activity
 
 <div align="center">
   <img src="https://streak-stats.demolab.com/?user=garmoths&theme=transparent&hide_border=true&title_color=3776AB&text_color=ffffff&icon_color=3776AB&background=00000000" alt="Garmoths's GitHub Streak" />
